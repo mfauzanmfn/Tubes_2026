@@ -6,19 +6,13 @@
 #include <iostream>
 using namespace std;
 
-struct Pembeli;
-
 typedef struct elm_child3 *adr_child3;
 
 struct elm_child3 {
     info_child3 info;
-    adr_child3 next;
-    Pembeli* pembeli;
 };
 
 struct List_child3 {
-    adr_child3 first;
-
 };
 
 void create_list_child3(List_child3 &L);
