@@ -1,9 +1,6 @@
 #include "parent1.h"
 #include "relasi1.h"
 
-#include "parent1.h"
-#include "relasi1.h"
-
 void create_list_parent1(List_parent1 &L) {
     L.first = nullptr;
     L.last = nullptr;
@@ -75,7 +72,6 @@ void delete_parent1(List_parent1 &L, adr_parent1 &P) {
     }
 }
 
-
 void print_list_parent1(List_parent1 L, bool all) {
     if (L.first == nullptr) {
         cout << "List parent kosong" << endl;
@@ -85,7 +81,9 @@ void print_list_parent1(List_parent1 L, bool all) {
     adr_parent1 P = L.first;
     int i = 1;
     while (P != nullptr) {
-        cout << i << ". " << P->info << endl;
+        cout << i << ". " << P->info.id << " | "
+             << P->info.nama_toko << " | "
+             << P->info.alamat << endl;
 
         if (all) {
             adr_rel1 R = P->relasi.first;
@@ -93,7 +91,10 @@ void print_list_parent1(List_parent1 L, bool all) {
                 cout << "   (belum punya child)" << endl;
             }
             while (R != nullptr) {
-                cout << "   - " << R->child->info << endl;
+                cout << "   - " << R->child->info.id << " | "
+                     << R->child->info.nama_produk << " | Rp"
+                     << R->child->info.harga << " | stok: "
+                     << R->child->info.stok << endl;
                 R = R->next;
             }
         }
@@ -106,7 +107,7 @@ void print_list_parent1(List_parent1 L, bool all) {
 adr_parent1 find_element_parent1(List_parent1 L, info_parent1 x) {
     adr_parent1 P = L.first;
     while (P != nullptr) {
-        if (P->info == x) {
+        if (P->info.id == x.id) {
             return P;
         }
         P = P->next;
