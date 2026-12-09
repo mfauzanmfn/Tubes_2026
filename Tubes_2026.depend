@@ -108,7 +108,7 @@
 1795545088 g:\slide\asd\tubes_2026\kel_3\menu3.h
 	"parent3.h"
 
-1795586659 source:a:\tugas kuliah\semester 3\struktur data\dari github\tubes_2026\kel_1\child1.cpp
+1796727645 source:a:\tugas kuliah\semester 3\struktur data\dari github\tubes_2026\kel_1\child1.cpp
 	"child1.h"
 
 1795620555 a:\tugas kuliah\semester 3\struktur data\dari github\tubes_2026\kel_1\child1.h
@@ -186,7 +186,7 @@
 	"child3.h"
 	<iostream>
 
-1796480659 a:\tugas kuliah\semester 3\struktur data\dari github\tubes_2026\kel_3\child3.h
+1796662002 a:\tugas kuliah\semester 3\struktur data\dari github\tubes_2026\kel_3\child3.h
 	"../tipe_data.h"
 	<iostream>
 
@@ -214,9 +214,13 @@
 1795586659 source:a:\tugas kuliah\semester 3\struktur data\dari github\tubes_2026\tipe_data.cpp
 	"tipe_data.h"
 
-1796480683 source:a:\tugas kuliah\semester 3\struktur data\dari github\tubes_2026\kel_1\relasi1.cpp
+1796727645 source:a:\tugas kuliah\semester 3\struktur data\dari github\tubes_2026\kel_1\relasi1.cpp
 	"relasi1.h"
 
-1796480659 source:a:\tugas kuliah\semester 3\struktur data\dari github\tubes_2026\kel_3\child3.cpp
+1796662016 source:a:\tugas kuliah\semester 3\struktur data\dari github\tubes_2026\kel_3\child3.cpp
 	"child3.h"
+
+1796726533 source:a:\tugas kuliah\semester 3\struktur data\dari github\tubes_2026\kel_1\parent1.cpp
+	"parent1.h"
+	"relasi1.h"
 

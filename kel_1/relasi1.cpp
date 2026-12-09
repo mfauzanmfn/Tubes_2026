@@ -101,7 +101,7 @@ void print_list_rel1(List_rel1 L, bool all) {
     while (P != nullptr) {
         cout << "   " << nomor << ". ";
         if (P->child != nullptr) {
-            print_data(P->child->info, all);
+            print_data(P->child->info, true);
         } else {
             cout << "(pointer Produk tidak valid)" << endl;
         }
