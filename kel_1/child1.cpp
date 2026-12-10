@@ -13,7 +13,7 @@ adr_child1 alokasi_child1(info_child1 x) {
 }
 
 void insert_last_child1(List_child1 &L, adr_child1 P) {
-    if (P != nullptr && find_element_child1(L, P->info) == nullptr) {
+    if (P != nullptr && find_element_child1(L, P->info.id) == nullptr) {
         if (L.first == nullptr) {
             L.first = P;
         } else {
@@ -79,11 +79,11 @@ void print_list_child1(List_child1 L, bool all) {
     }
 }
 
-adr_child1 find_element_child1(List_child1 L, info_child1 x) {
+adr_child1 find_element_child1(List_child1 L, string id) {
     adr_child1 P = L.first;
     bool found = false;
     while (P != nullptr && !found) {
-        if (P->info.id == x.id) {
+        if (P->info.id == id) {
             found = true;
         } else {
             P = P->next;
